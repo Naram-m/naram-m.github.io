@@ -22,4 +22,8 @@ tags:
 hugoblox:
   ids:
     arxiv: "2609.30556"
+
+links:
+  - type: poster
+    url: uploads/NeurIPS26_poster.pdf
 ---
